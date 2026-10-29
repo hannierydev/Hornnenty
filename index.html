@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hornnenty</title>
+  <link rel="icon" type="image/x-icon" href="./favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./style.css"/>
+</head>
+<body>
+  <div class="ambient"></div>
+  <div class="app">
+    <header>
+      <div class="logo">
+        <div class="logo-title"><span>Hornnenty | A Consistência Perfeita</span></div>
+        <div class="logo-sub">Acompanhe hábitos diários · Construa Sequências Implacaveis</div>
+      </div>
+      <div class="header-actions" id="headerActions"></div>
+    </header>
+    <div id="root"></div>
+  </div>
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Scripts locais relativos -->
+  <script src="./app.js"></script>
+  <script src="./notion.js"></script>
+  <script>init();</script>
+  <!-- SDK Oficial do Supabase via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  
+  <!-- Seus scripts na ordem correta -->
+  <script src="./supabase.js"></script>
+  <script src="./app.js"></script>
+  <script src="./notion.js"></script>
+  <script>init();</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "Constancia",
+  "short_name": "Constancia",
+  "icons": [
+    {
+      "src": "/Constancia/icone/favicon.ico",
+      "sizes": "2000x2000",
+      "type": "image/x-icon"
+    }
+  ],
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
